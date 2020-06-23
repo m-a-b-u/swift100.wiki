@@ -1,7 +1,7 @@
 ### Days 1-12: Introduction to Swift
 
 * Day 1 – variables, simple data types, and string interpolation [X on 23.06.2020]
-> `Easy start with general programming basics, let´s see how it will continue`
+> `m-a-b-u: Easy start with general programming basics, let´s see how it will continue.`
 * Day 2 – arrays, dictionaries, sets, and enums
 * Day 3 – operators and conditions
 * Day 4 – loops, loops, and more loops
