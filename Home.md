@@ -2,7 +2,8 @@
 
 * Day 1 – variables, simple data types, and string interpolation [X on 23.06.2020]
 > `m-a-b-u: Easy start with general programming basics, let´s see how it will continue.`
-* Day 2 – arrays, dictionaries, sets, and enums
+* Day 2 – arrays, dictionaries, sets, and enums [X on 24.06.2020]
+> `m-a-b-u: Much more interesting now. Do not know yet how to best implement this in bigger projects`
 * Day 3 – operators and conditions
 * Day 4 – loops, loops, and more loops
 * Day 5 – functions, parameters, and errors
