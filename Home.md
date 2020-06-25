@@ -4,7 +4,8 @@
 > `m-a-b-u: Easy start with general programming basics, let´s see how it will continue.`
 * Day 2 – arrays, dictionaries, sets, and enums [X on 24.06.2020]
 > `m-a-b-u: Much more interesting now. Do not know yet how to best implement this in bigger projects`
-* Day 3 – operators and conditions
+* Day 3 – operators and conditions [X on 25.06.2020]
+> `m-a-b-u: Nice to see what you can do with them. Ongoing I would say. Still motivated. Actually I understand everything`
 * Day 4 – loops, loops, and more loops
 * Day 5 – functions, parameters, and errors
 * Day 6 – closures part one
