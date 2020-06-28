@@ -8,7 +8,8 @@
 > `m-a-b-u: Nice to see what you can do with them. Ongoing I would say. Still motivated. Actually I understand everything`
 * Day 4 – loops, loops, and more loops [X on 26.06.2020]
 > `m-a-b-u: WTF, the review here was really tough for me... So it´s getting harder and longer to understand everything`
-* Day 5 – functions, parameters, and errors
+* Day 5 – functions, parameters, and errors [X on 28.06.2020]
+> `m-a-b-u: interesting how swift handle functions compared to other langauges. Way more natural`
 * Day 6 – closures part one
 * Day 7 – closures part two
 * Day 8 – structs, properties, and methods
