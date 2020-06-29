@@ -10,8 +10,10 @@
 > `m-a-b-u: WTF, the review here was really tough for me... So it´s getting harder and longer to understand everything`
 * Day 5 – functions, parameters, and errors [X on 28.06.2020]
 > `m-a-b-u: interesting how swift handle functions compared to other langauges. Way more natural`
-* Day 6 – closures part one
-* Day 7 – closures part two
+* Day 6 – closures part one [X on 29.06.2020]
+> `m-a-b-u: Understand closures technically, but not yet how to use them. Hopefully I will find it out soon`
+* Day 7 – closures part two [X on 29.06.2020]
+> `m-a-b-u: Same comment as above, still confused about closures`
 * Day 8 – structs, properties, and methods
 * Day 9 – access control, static properties, and laziness
 * Day 10 – classes and inheritance
