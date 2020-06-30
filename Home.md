@@ -14,8 +14,10 @@
 > `m-a-b-u: Understand closures technically, but not yet how to use them. Hopefully I will find it out soon`
 * Day 7 – closures part two [X on 29.06.2020]
 > `m-a-b-u: Same comment as above, still confused about closures`
-* Day 8 – structs, properties, and methods
-* Day 9 – access control, static properties, and laziness
+* Day 8 – structs, properties, and methods [X on 30.06.2020]
+> `m-a-b-u: I love structs and how it was presented, but...`
+* Day 9 – access control, static properties, and laziness [X on 30.06.2020]
+> `m-a-b-u: ... I did not get the self stuff inside a struct. Maybe it´s getting better with the review test`
 * Day 10 – classes and inheritance
 * Day 11 – protocols, extensions, and protocol extensions
 * Day 12 – optionals, unwrapping, and typecasting
