@@ -19,6 +19,7 @@
 * Day 9 – access control, static properties, and laziness [X on 30.06.2020]
 > `m-a-b-u: ... I did not get the self stuff inside a struct. Maybe it´s getting better with the review test`
 * Day 10 – classes and inheritance
+> `m-a-b-u: ... I am back, classes already known from other coding languages, not really new things`
 * Day 11 – protocols, extensions, and protocol extensions
 * Day 12 – optionals, unwrapping, and typecasting
 
